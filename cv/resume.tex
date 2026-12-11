@@ -26,24 +26,22 @@
     pretraining on wrist accelerometry, with 5M--100M-parameter models in six architectures, 18.2M~hours from
     115K+~people, and 15 evaluation datasets. Worked on much of the pretraining and evaluation, and showed that
     combining sensors consistently beats any single sensor.
-  \item \textbf{Disease prediction and genetics.} A follow-up journal paper (in prep., co-first author) applies the models
-    to diagnosis, prognosis, and disease progression in five cohorts, studies the genetics of the learned traits, and
-    integrates the models with LLMs.
+  \item \textbf{Wearables and genetics.} A follow-up paper (in prep., co-first author, ran the genetic studies) covers
+    hundreds of conditions, ALS and Parkinson's progression, and an LLM health agent, and tests whether the learned
+    traits are heritable and share genetics with disease.
   \item \textbf{Genetics-aware training.} Developing a loss that pushes a model's learned traits to be heritable and genetically
     correlated with disease.
 \end{itemize}
 
-\thread{Statistical genetics at biobank scale}{}
+\thread{Statistical genetics}{}
 \begin{itemize}
-  \item \textbf{Gene--gene interactions.} Co-developed scalable tests for interactions between variants (QuadKAST, co-first
-    author, and FAME) and ran their calibration and power simulations. Now extending it to rare disease,
-    supported by an Anthropic AI for Science grant.
-  \item \textbf{Gene--environment interactions.} Helped develop ENGINE, which learns which combinations of exposures
-    change genetic effects, and REGENA (second author, in revision), which separates trait scale and amplification from
-    real differences in genetic effects.
-  \item \textbf{Genetic effects across genes, cells, and tissues.} Ran real-data analyses for FLEX, which estimates the
-    heritability of rare variants gene by gene. Also building a single-cell model of genetic effects across cell
-    types and a genetic-correlation atlas across 53 tissues.
+  \item \textbf{Genetic effects in single cells.} Building a model that separates genetic and environmental effects on
+    the expression of individual cells and lets them vary by cell type or along continuous cell states, in blood and
+    brain (in prep., lead).
+  \item \textbf{Genetic interactions.} Co-developed scalable tests for gene--gene interactions (QuadKAST, co-first author,
+    and FAME) and \mbox{multiGENIE} (co-first author, under review), which finds which of a biobank's exposures change genetic
+    effects, and helped develop ENGINE and REGENA (in revision). Now extending the gene--gene work to rare disease with
+    an Anthropic AI for Science grant.
 \end{itemize}
 
 % ---------- publications ----------
@@ -75,6 +73,9 @@
       {Z.~Liu, B.~Fu, M.~Jeong, P.~Anand, \me, et al.}
       {bioRxiv 2025\sep in revision at \vn{Nature Genetics}}
       {https://doi.org/10.1101/2025.10.07.681018}
+  \pubnolink{multiGENIE reveals the exposome architecture of gene--environment interaction at biobank scale}
+      {Z.~Liu*, \me*, M.~Jeong, R.~Wang, A.~Gorla, S.~Sankararaman}
+      {under review at \vn{RECOMB}\sep\href{https://github.com/sriramlab/multiGENIE}{code}}
 \end{itemize}
 
 % ---------- awards ----------
@@ -85,13 +86,8 @@
 
 % ---------- teaching ----------
 \section{Teaching}
-\role{Teaching Assistant}{UCLA}{2025 -- 2026}
-\begin{itemize}
-  \item AI for Computational Genomics (Spring 2025, $\sim$120 students). Co-wrote three new assignments
-    for its AI redesign.
-  \item Machine Learning Applications in Genetics (Spring 2026) and Machine Learning Applications
-    in Biomedicine (Winter 2025).
-\end{itemize}
+\role{Teaching Assistant}{UCLA \note{\sep AI for Computational Genomics ($\sim$120 students, co-wrote three new assignments),
+  ML Applications in Genetics, ML Applications in Biomedicine}}{2025 -- 2026}
 
 % ---------- earlier experience ----------
 \section{Earlier Experience}
